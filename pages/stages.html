@@ -1,0 +1,146 @@
+-<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stages et expériences professionnelles de Latrach Manel.">
+
+    <title>Stages et expériences - Latrach Manel</title>
+
+    <!-- Bootstrap (mise en page) + Bootstrap Icons (icônes), chargés depuis un CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Notre feuille de style personnelle (couleurs, cartes, tableaux...) -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- ===== EN-TÊTE : logo + menu de navigation (balises sémantiques <header> et <nav>) ===== -->
+
+<header>
+    <nav aria-label="Menu principal" class="navbar navbar-expand-xl navbar-flottante">
+
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+            <img src="../images/photo.jpg" class="logo-rond" alt="Photo de Latrach Manel">
+            Latrach Manel
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+                <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link active" href="stages.html">Stages</a></li>
+                <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+                <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+                <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+                <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </div>
+
+    </nav>
+</header>
+
+<!-- ===== CONTENU PRINCIPAL de la page (balise sémantique <main>) ===== -->
+
+<main class="container my-5">
+
+    <!-- Chaque stage / expérience = une carte <article> (durée, lieu, objectif) -->
+    <h1 class="titre-page">Mes stages et expériences</h1>
+
+    <!-- Premier stage -->
+    <article class="carte-parcours">
+
+        <span class="badge-date">Janvier - Février 2024</span>
+
+        <div class="infos">
+            <h3>Stage d'initiation</h3>
+
+            <p><strong>Lieu :</strong> Cyber Park, Tataouine</p>
+
+            <p><strong>Poste :</strong> Développeuse Web stagiaire</p>
+
+            <p>
+                <strong>Objectif :</strong>
+                Découvrir le milieu professionnel et développer
+                mes premières compétences en programmation web.
+            </p>
+        </div>
+
+    </article>
+
+    <!-- Deuxième stage -->
+    <article class="carte-parcours">
+
+        <span class="badge-date">Été 2024</span>
+
+        <div class="infos">
+            <h3>Stage de perfectionnement</h3>
+
+            <p><strong>Lieu :</strong> Cyber Park, Tataouine</p>
+
+            <p><strong>Projet :</strong> Tavino</p>
+
+            <p>
+                <strong>Objectif :</strong>
+                Participer à la conception et au développement
+                d'une plateforme web de réservation et de gestion
+                d'événements avec des technologies Full Stack.
+            </p>
+        </div>
+
+    </article>
+
+    <!-- Projet personnel -->
+    <article class="carte-parcours">
+
+        <span class="badge-date">2026</span>
+
+        <div class="infos">
+            <h3>Projet personnel : Mon portfolio web</h3>
+
+            <p><strong>Lieu :</strong> IIT, Sfax</p>
+
+            <p><strong>Technologies :</strong> HTML, CSS, JavaScript et Bootstrap</p>
+
+            <p>
+                <strong>Objectif :</strong>
+                Concevoir et développer un site web personnel
+                pour présenter mon parcours académique,
+                mes compétences et mes réalisations.
+            </p>
+        </div>
+
+    </article>
+
+</main>
+
+<!-- ===== PIED DE PAGE (balise sémantique <footer>) ===== -->
+
+<footer>
+    <p class="mb-0">&copy; 2026 - Latrach Manel - IIT</p>
+</footer>
+
+<!-- Bouton flottant : retour en haut de la page -->
+
+<a href="#" class="btn-haut" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- JavaScript de Bootstrap (menu burger sur mobile) -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

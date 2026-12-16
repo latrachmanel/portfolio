@@ -3,132 +3,228 @@
 <html lang="fr">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Formulaire de contact et coordonnées de Latrach Manel.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contactez Latrach Manel pour toute question ou opportunité professionnelle.">
 
-  <title>Contact - Latrach Manel</title>
+    <title>Contact - Latrach Manel</title>
 
-  <!-- Bootstrap (mise en page) + Bootstrap Icons (icônes), chargés depuis un CDN -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <!-- Notre feuille de style personnelle (couleurs, cartes, tableaux...) -->
-  <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
-
-<!-- ===== EN-TÊTE : logo + menu de navigation (balises sémantiques <header> et <nav>) ===== -->
+<body id="haut">
 
 <header>
-  <nav aria-label="Menu principal" class="navbar navbar-expand-xl navbar-flottante">
+    <nav class="navbar navbar-expand-xl navbar-flottante">
 
-    <a class="navbar-brand d-flex align-items-center" href="../index.html">
-      <img src="../images/photo.jpg" class="logo-rond" alt="Photo de Latrach Manel">
-      Latrach Manel
-    </a>
+        <a class="navbar-brand" href="../index.html">
+            <img src="../images/photo.jpg" class="logo-rond" alt="Photo de Manel">
+            Latrach Manel
+        </a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-    <div class="collapse navbar-collapse justify-content-end" id="menu">
-      <ul class="navbar-nav">
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+            <ul class="navbar-nav">
+                <li><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li><a class="nav-link" href="parcours.html">Parcours</a></li>
+                <li><a class="nav-link" href="competences.html">Compétences</a></li>
+                <li><a class="nav-link" href="stages.html">Stages</a></li>
+                <li><a class="nav-link" href="evenements.html">Événements</a></li>
+                <li><a class="nav-link" href="matieres.html">Matières</a></li>
+                <li><a class="nav-link" href="passions.html">Passions</a></li>
+                <li><a class="nav-link" href="quiz.html">Quiz</a></li>
+                <li><a class="nav-link active" href="contact.html">Contact</a></li>
+                <li><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </div>
 
-        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
-        <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
-        <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
-        <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
-        <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
-        <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
-        <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
-        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
-        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
-
-      </ul>
-    </div>
-
-  </nav>
+    </nav>
 </header>
-
-<!-- ===== CONTENU PRINCIPAL de la page (balise sémantique <main>) ===== -->
 
 <main class="container my-5">
 
-  <h1 class="titre-page">Contactez-moi</h1>
+    <h1 class="titre-page">Contactez-moi</h1>
 
-  <section class="quiz-carte">
-
-    <!-- Formulaire de contact : le bouton ouvre le client mail du visiteur avec le message pré-rempli -->
-    <form action="mailto:manellatrachali@gmail.com" method="post" enctype="text/plain">
-
-      <label class="form-label fw-bold" for="nom">Nom</label>
-      <input type="text" id="nom" name="Nom" class="form-control mb-3" placeholder="Votre nom" required>
-
-      <label class="form-label fw-bold" for="email">Email</label>
-      <input type="email" id="email" name="Email" class="form-control mb-3" placeholder="Votre adresse email" required>
-
-      <label class="form-label fw-bold" for="sujet">Sujet</label>
-      <input type="text" id="sujet" name="Sujet" class="form-control mb-3" placeholder="Sujet de votre message">
-
-      <label class="form-label fw-bold" for="message">Message</label>
-      <textarea id="message" name="Message" rows="5" class="form-control mb-3" placeholder="Écrivez votre message ici..." required></textarea>
-
-      <button type="submit" class="btn-vert">
-        <i class="bi bi-send"></i> Envoyer
-      </button>
-
-    </form>
-
-    <hr class="my-4">
-
-    <!-- Coordonnées directes -->
-    <h2 class="sous-titre">Mes coordonnées</h2>
-
-    <p>
-      <i class="bi bi-envelope"></i>
-      <a href="mailto:manellatrachali@gmail.com">manellatrachali@gmail.com</a>
+    <p class="text-center mb-5">
+        Une question, une proposition de collaboration ou une opportunité professionnelle ?
+        N'hésitez pas à me contacter !
     </p>
 
-    <p>
-      <i class="bi bi-linkedin"></i>
-      <a href="https://www.linkedin.com/in/latrach-manel-5532a4214/" target="_blank">
-        Mon profil LinkedIn
-      </a>
-    </p>
+    <div class="row g-4">
 
-    <p>
-      <i class="bi bi-github"></i>
-      <a href="https://github.com/latrachmanel" target="_blank">
-        Mon profil GitHub
-      </a>
-    </p>
+        <!-- Formulaire de contact -->
+        <div class="col-lg-7">
 
-    <p>
-      <i class="bi bi-geo-alt"></i>
-      Sfax, Tunisie
-    </p>
+            <section class="quiz-carte">
 
-  </section>
+                <h2 class="sous-titre mt-0">
+                    <i class="bi bi-chat-dots"></i>
+                    Envoyer un message
+                </h2>
+
+                <p class="text-muted mb-4">
+                    Remplissez le formulaire, je serai ravie de vous répondre.
+                </p>
+
+                <form action="https://formsubmit.co/manellatrachali@gmail.com"
+                      method="POST">
+
+                    <input type="hidden" name="_subject"
+                      value="Nouveau message - Portfolio de Manel">
+
+                    <input type="hidden" name="_template" value="table">
+
+                    <input type="hidden" name="_captcha" value="true">
+
+                    <div class="mb-3">
+                        <label for="nom" class="form-label fw-semibold">
+                            Nom complet *
+                        </label>
+                        <input type="text" id="nom" name="Nom" class="form-control" placeholder="Entrez votre nom" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold">
+                            Adresse email *
+                        </label>
+                        <input type="email" id="email" name="Email" class="form-control" placeholder="exemple@email.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="sujet" class="form-label fw-semibold">
+                            Sujet *
+                        </label>
+                        <input type="text" id="sujet" name="Sujet" class="form-control" placeholder="Objet de votre message" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="message" class="form-label fw-semibold">
+                            Votre message *
+                        </label>
+                        <textarea id="message" name="Message" class="form-control" rows="6" placeholder="Écrivez votre message ici..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-vert">
+                        <i class="bi bi-send"></i>
+                        Envoyer le message
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <!-- Informations de contact -->
+        <div class="col-lg-5">
+
+            <section class="quiz-carte h-100">
+
+                <h2 class="sous-titre mt-0">
+                    <i class="bi bi-person-lines-fill"></i>
+                    Mes coordonnées
+                </h2>
+
+                <p class="text-muted mb-4">
+                    Voici les moyens de me contacter et de découvrir mon travail.
+                </p>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <i class="bi bi-envelope fs-3 text-success"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <br>
+                        <a href="mailto:manellatrachali@gmail.com">
+                            manellatrachali@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <i class="bi bi-linkedin fs-3 text-success"></i>
+                    <div>
+                        <strong>LinkedIn</strong>
+                        <br>
+                        <a href="https://www.linkedin.com/in/latrach-manel-5532a4214/" target="_blank" rel="noopener noreferrer">
+                            Visiter mon profil
+                        </a>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <i class="bi bi-github fs-3 text-success"></i>
+                    <div>
+                        <strong>GitHub</strong>
+                        <br>
+                        <a href="https://github.com/latrachmanel" target="_blank" rel="noopener noreferrer">
+                            Découvrir mes projets
+                        </a>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <i class="bi bi-geo-alt fs-3 text-success"></i>
+                    <div>
+                        <strong>Localisation</strong>
+                        <br>
+                        <span>Sfax, Tunisie</span>
+                    </div>
+                </div>
+
+                <hr>
+
+                <h3 class="sous-titre">
+                    Retrouvez-moi
+                </h3>
+
+                <div class="reseaux">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/manel.latrach.31" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/latrach_manel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://wa.me/+21624017262" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
 
 </main>
 
-<!-- ===== PIED DE PAGE (balise sémantique <footer>) ===== -->
-
 <footer>
-  <p class="mb-0">&copy; 2026 - Latrach Manel - IIT</p>
+    <p class="mb-0">&copy; 2026 - Latrach Manel - IIT</p>
 </footer>
 
-<!-- Bouton flottant : retour en haut de la page -->
-
-<a href="#" class="btn-haut" aria-label="Retour en haut">
-  <i class="bi bi-arrow-up"></i>
+<a href="#haut" class="btn-haut" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
 </a>
 
-<!-- JavaScript de Bootstrap (menu burger sur mobile) -->
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
 </html>

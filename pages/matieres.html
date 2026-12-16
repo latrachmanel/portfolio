@@ -3,140 +3,290 @@
 <html lang="fr">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Matières étudiées et TP/projets réalisés.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Mes matières et projets - Latrach Manel</title>
+    <meta name="description" content="Matières étudiées et projets réalisés par Latrach Manel.">
 
-  <!-- Bootstrap (mise en page) + Bootstrap Icons (icônes), chargés depuis un CDN -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <!-- Notre feuille de style personnelle (couleurs, cartes, tableaux...) -->
-  <link rel="stylesheet" href="../css/style.css">
+    <title>Matières et projets - Latrach Manel</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS personnel -->
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-<!-- ===== EN-TÊTE : logo + menu de navigation (balises sémantiques <header> et <nav>) ===== -->
+<!-- ===== EN-TÊTE ===== -->
 
 <header>
-  <nav aria-label="Menu principal" class="navbar navbar-expand-xl navbar-flottante">
 
-    <a class="navbar-brand d-flex align-items-center" href="../index.html">
-      <img src="../images/photo.jpg" class="logo-rond" alt="Photo de Latrach Manel">
-      Latrach Manel
-    </a>
+    <nav aria-label="Menu principal" class="navbar navbar-expand-xl navbar-flottante">
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
 
-    <div class="collapse navbar-collapse justify-content-end" id="menu">
-      <ul class="navbar-nav">
+            <img src="../images/photo.jpg"
+                class="logo-rond"
+                alt="Photo de Latrach Manel">
 
-        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
-        <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
-        <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
-        <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
-        <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
-        <li class="nav-item"><a class="nav-link active" href="matieres.html">Matières</a></li>
-        <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
-        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            Latrach Manel
 
-      </ul>
-    </div>
+        </a>
 
-  </nav>
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Afficher le menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+                <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
+                <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+                <li class="nav-item"><a class="nav-link active" href="matieres.html">Matières</a></li>
+                <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+                <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
 </header>
 
-<!-- ===== CONTENU PRINCIPAL de la page (balise sémantique <main>) ===== -->
+
+<!-- ===== CONTENU PRINCIPAL ===== -->
 
 <main class="container my-5">
 
-  <h1 class="titre-page">Mes matières et projets</h1>
+    <h1 class="titre-page">Mes matières et projets</h1>
 
-  <!-- Tableau : matière étudiée -> TP / projets réalisés -->
-  <table class="table-competences">
+    <p class="text-center mb-4">
+        Découvrez les matières étudiées et les travaux pratiques
+        réalisés durant mon parcours universitaire à l'IIT.
+    </p>
 
-    <thead>
-      <tr>
-        <th>Matière</th>
-        <th>TP / Projets réalisés</th>
-      </tr>
-    </thead>
 
-    <tbody>
+    <!-- ===== TABLEAU DES MATIÈRES ===== -->
 
-      <tr>
-        <td>Programmation Web I</td>
-        <td>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS3</span>
-          <span class="tag">Bootstrap</span>
-          <span class="tag">Site web personnel</span>
-        </td>
-      </tr>
+    <div class="table-responsive">
 
-      <tr>
-        <td>Programmation Python</td>
-        <td>
-          <span class="tag">Conditions et boucles</span>
-          <span class="tag">Fonctions</span>
-          <span class="tag">Listes et dictionnaires</span>
-        </td>
-      </tr>
+        <table class="table-competences">
 
-      <tr>
-        <td>Programmation C</td>
-        <td>
-          <span class="tag">Conditions</span>
-          <span class="tag">Boucles</span>
-          <span class="tag">Fonctions</span>
-          <span class="tag">Pointeurs</span>
-          <span class="tag">Structures</span>
-        </td>
-      </tr>
+            <thead>
 
-      <tr>
-        <td>Bases de données</td>
-        <td>
-          <span class="tag">Modèle entité-relation</span>
-          <span class="tag">MCD et MLD</span>
-          <span class="tag">SQL</span>
-        </td>
-      </tr>
+                <tr>
+                    <th>Matières</th>
+                    <th>Travaux pratiques et projets</th>
+                </tr>
 
-      <tr>
-        <td>Comptabilité</td>
-        <td>
-          <span class="tag">Comptes en T</span>
-          <span class="tag">Actif et Passif</span>
-          <span class="tag">Plan des comptes</span>
-        </td>
-      </tr>
+            </thead>
 
-    </tbody>
+            <tbody>
 
-  </table>
+                <!-- Programmation Web -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-code-slash"></i>
+                        Programmation Web I
+                    </td>
+
+                    <td>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Site web personnel</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Python -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-terminal"></i>
+                        Programmation Python
+                    </td>
+
+                    <td>
+                        <span class="tag">Variables</span>
+                        <span class="tag">Conditions</span>
+                        <span class="tag">Boucles</span>
+                        <span class="tag">Fonctions</span>
+                        <span class="tag">Listes et dictionnaires</span>
+                        <span class="tag">Gestion des fichiers</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- C -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-file-code"></i>
+                        Programmation C
+                    </td>
+
+                    <td>
+                        <span class="tag">Conditions</span>
+                        <span class="tag">Boucles</span>
+                        <span class="tag">Fonctions</span>
+                        <span class="tag">Tableaux</span>
+                        <span class="tag">Pointeurs</span>
+                        <span class="tag">Structures</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Bases de données -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-database"></i>
+                        Bases de données
+                    </td>
+
+                    <td>
+                        <span class="tag">Modèle entité-association</span>
+                        <span class="tag">MCD</span>
+                        <span class="tag">MLD</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Oracle</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Système d'exploitation -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-pc-display"></i>
+                        Systèmes d'exploitation
+                    </td>
+
+                    <td>
+                        <span class="tag">Processus</span>
+                        <span class="tag">Sémaphores</span>
+                        <span class="tag">Mutex</span>
+                        <span class="tag">Synchronisation</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Architecture -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-cpu"></i>
+                        Architecture des ordinateurs
+                    </td>
+
+                    <td>
+                        <span class="tag">Systèmes de numération</span>
+                        <span class="tag">Codage des informations</span>
+                        <span class="tag">Signaux numériques</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Mathématiques -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-calculator"></i>
+                        Mathématiques
+                    </td>
+
+                    <td>
+                        <span class="tag">Probabilités</span>
+                        <span class="tag">Combinatoire</span>
+                        <span class="tag">Analyse</span>
+                    </td>
+
+                </tr>
+
+
+                <!-- Comptabilité -->
+
+                <tr>
+
+                    <td>
+                        <i class="bi bi-calculator-fill"></i>
+                        Comptabilité
+                    </td>
+
+                    <td>
+                        <span class="tag">Comptes en T</span>
+                        <span class="tag">Actif et Passif</span>
+                        <span class="tag">Plan comptable</span>
+                        <span class="tag">Virements</span>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
 
 </main>
 
-<!-- ===== PIED DE PAGE (balise sémantique <footer>) ===== -->
+
+<!-- ===== PIED DE PAGE ===== -->
 
 <footer>
-  <p class="mb-0">&copy; 2026 - Latrach Manel - IIT</p>
+
+    <p class="mb-0">
+        &copy; 2026 - Latrach Manel - IIT
+    </p>
+
 </footer>
 
-<!-- Bouton flottant : retour en haut de la page -->
+
+<!-- ===== RETOUR EN HAUT ===== -->
 
 <a href="#" class="btn-haut" aria-label="Retour en haut">
-  <i class="bi bi-arrow-up"></i>
+
+    <i class="bi bi-arrow-up"></i>
+
 </a>
 
-<!-- JavaScript de Bootstrap (menu burger sur mobile) -->
+
+<!-- ===== JAVASCRIPT BOOTSTRAP ===== -->
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 

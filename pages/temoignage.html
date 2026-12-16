@@ -1,30 +1,27 @@
-```html
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Témoignage sur l'Institut International de Technologie (IIT).">
+    <meta name="description" content="Témoignage de Latrach Manel sur son expérience à l'IIT.">
 
     <title>Témoignage - Latrach Manel</title>
 
-    <!-- Bootstrap CSS -->
-    <!-- Bootstrap (mise en page) + Bootstrap Icons (icônes), chargés depuis un CDN -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
     <!-- CSS personnalisé -->
-    <!-- Notre feuille de style personnelle (couleurs, cartes, tableaux...) -->
-  <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <!-- ===== EN-TÊTE : logo + menu de navigation (balises sémantiques <header> et <nav>) ===== -->
+    <!-- Menu de navigation -->
     <header>
         <nav aria-label="Menu principal" class="navbar navbar-expand-xl navbar-flottante">
 
@@ -34,12 +31,12 @@
             </a>
 
             <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse justify-content-end" id="menu">
-
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
                     <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
@@ -52,54 +49,51 @@
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="nav-link active" href="temoignage.html">Témoignage</a></li>
                 </ul>
-
             </div>
         </nav>
     </header>
 
     <!-- Contenu principal -->
-    <!-- ===== CONTENU PRINCIPAL de la page (balise sémantique <main>) ===== -->
     <main class="container my-5">
 
-        <h1 class="titre-page">Mon témoignage sur l'IIT</h1>
+        <h1 class="titre-page">Mon expérience à l'IIT</h1>
 
-        <section class="quiz-carte mb-4">
+        <section class="quiz-carte p-4 p-md-5 text-center">
 
-            <!-- Citation : balise sémantique <blockquote> -->
-            <blockquote class="blockquote mb-0">
+            <i class="bi bi-quote fs-1 text-primary"></i>
 
-                <p>
-                    J'ai rejoint l'IIT en première année Génie Informatique.
-                    J'ai apprécié la qualité des cours, la disponibilité
-                    des enseignants et l'ambiance du campus.
+            <p class="mt-3">
+                Étudier à l'Institut International de Technologie est
+                une expérience enrichissante qui me permet d'approfondir
+                mes connaissances, de développer mes compétences et de
+                découvrir de nouvelles technologies. Grâce aux cours
+                et aux projets pratiques, je progresse chaque jour et
+                me rapproche de mes objectifs professionnels.
+            </p>
+
+            <footer class="mt-4">
+                <strong>Latrach Manel</strong>
+                <p class="text-muted mb-0">
+                    Étudiante en 1ère année Génie Informatique – IIT
                 </p>
-
-                <footer class="blockquote-footer">
-                    Latrach Manel, 1ère année Génie Informatique
-                </footer>
-
-            </blockquote>
+            </footer>
 
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <!-- ===== PIED DE PAGE (balise sémantique <footer>) ===== -->
+    <!-- Pied de page -->
     <footer>
         <p class="mb-0">&copy; 2026 - Latrach Manel - IIT</p>
     </footer>
 
-    <!-- Bouton retour en haut -->
-    <!-- Bouton flottant : retour en haut de la page -->
+    <!-- Retour en haut -->
     <a href="#" class="btn-haut" aria-label="Retour en haut">
         <i class="bi bi-arrow-up"></i>
     </a>
 
     <!-- Bootstrap JavaScript -->
-    <!-- JavaScript de Bootstrap (menu burger sur mobile) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
-```

@@ -1,75 +1,289 @@
-/* Variables de couleurs réutilisées partout (modifier ici = changer tout le site) */
-:root { --vert: #2e9e82; --vert-fonce: #1f7a63; --fond: #f4faf8; }
-body { font-family: 'Segoe UI', sans-serif; background: var(--fond); color: #333; }
-
-/* ----- Barre de navigation arrondie et flottante ----- */
-.navbar-flottante { background: #fff; border-radius: 50px; box-shadow: 0 4px 15px rgba(0,0,0,.1); margin: 20px auto; padding: 8px 25px; max-width: 1150px; }
-.navbar-flottante .navbar-brand { color: var(--vert); font-weight: bold; }
-.navbar-flottante .nav-link { color: #333; font-weight: 500; font-size: .9rem; border-radius: 30px; padding: 6px 14px !important; margin: 0 2px; }
-.navbar-flottante .nav-link:hover, .navbar-flottante .nav-link.active { background: var(--vert); color: #fff; }
-.logo-rond { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; margin-right: 8px; }
-
-/* Titres de page (h1) et sous-titres (h2) */
-.titre-page { color: var(--vert); text-align: center; font-weight: 700; margin: 40px 0; }
-.sous-titre { color: var(--vert); font-weight: 700; margin: 35px 0 15px; }
-
-/* ----- Page d'accueil : salutation, nom, photo, icônes ----- */
-.salut { color: var(--vert); font-size: 1.4rem; }
-.nom { color: var(--vert); font-weight: 800; font-size: 3rem; }
-.photo-arrondie { width: 100%; max-width: 320px; border-radius: 30px; border: 5px solid var(--vert); box-shadow: 0 8px 25px rgba(46,158,130,.3); }
-.reseaux a { display: inline-flex; width: 42px; height: 42px; align-items: center; justify-content: center; border-radius: 50%; background: var(--vert); color: #fff; font-size: 1.2rem; margin-right: 10px; text-decoration: none; transition: .3s; }
-.reseaux a:hover { background: var(--vert-fonce); transform: translateY(-3px); }
-
-/* ----- Cartes du parcours et des stages (date + infos + image) ----- */
-.carte-parcours { display: flex; align-items: center; gap: 20px; background: #fff; border-radius: 15px; border-left: 5px solid var(--vert); padding: 20px 25px; margin-bottom: 20px; box-shadow: 0 3px 12px rgba(0,0,0,.08); }
-.carte-parcours .infos { flex: 1; }
-.carte-parcours h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 4px; }
-.carte-parcours p { margin-bottom: 2px; font-size: .9rem; color: #555; }
-.badge-date { background: #d9f0ea; color: var(--vert-fonce); padding: 6px 14px; border-radius: 8px; font-size: .85rem; font-weight: 600; white-space: nowrap; }
-.img-diplome { width: 110px; border-radius: 6px; border: 1px solid #ddd; }
-
-/* ----- Tableaux (compétences, matières) et petits "tags" ----- */
-.table-competences { width: 100%; background: #fff; border-radius: 15px; overflow: hidden; border-collapse: collapse; box-shadow: 0 3px 12px rgba(0,0,0,.08); }
-.table-competences th { background: var(--vert); color: #fff; padding: 15px; text-align: center; }
-.table-competences td { padding: 18px; text-align: center; border-bottom: 1px solid #eee; }
-.tag { display: inline-block; background: #d9f0ea; color: var(--vert-fonce); padding: 4px 14px; border-radius: 20px; font-size: .85rem; font-weight: 600; margin: 3px; }
-
-/* ----- Cartes événements / passions (avec effet de survol) ----- */
-.carte-event { background: #fff; border-radius: 15px; overflow: hidden; height: 100%; box-shadow: 0 3px 12px rgba(0,0,0,.08); transition: .3s; }
-.carte-event:hover { transform: translateY(-5px); }
-.carte-event img { width: 100%; height: 180px; object-fit: cover; }
-.carte-event .contenu { padding: 18px; }
-.carte-event h3 { font-size: 1.1rem; font-weight: 700; }
-.carte-event p { font-size: .9rem; color: #555; margin-bottom: 4px; }
-
-/* ----- Quiz, contact, témoignage : carte blanche centrée + boutons ----- */
-.quiz-carte { background: #fff; border-radius: 20px; padding: 30px; max-width: 800px; margin: auto; box-shadow: 0 5px 20px rgba(0,0,0,.08); }
-.quiz-carte h1 { color: var(--vert); text-align: center; font-weight: 700; }
-.question { border-left: 4px solid var(--vert); padding-left: 15px; margin-bottom: 25px; }
-.option { display: block; border: 1px solid #ddd; border-radius: 8px; padding: 10px 15px; margin-bottom: 8px; cursor: pointer; }
-.option:hover { background: #eef8f5; }
-.btn-vert, .btn-sombre { border: none; border-radius: 8px; padding: 10px 20px; font-weight: 600; color: #fff; }
-.btn-vert { background: var(--vert); }
-.btn-vert:hover { background: var(--vert-fonce); }
-.btn-sombre { background: #2b3a42; }
-.resultat-quiz { border: 2px solid var(--vert); border-radius: 10px; padding: 15px; margin-top: 20px; min-height: 50px; }
-
-/* ----- Pied de page + bouton "retour en haut" ----- */
-footer { background: var(--vert-fonce); color: #fff; text-align: center; padding: 15px 0; margin-top: 50px; }
-.btn-haut {
-  position: fixed;          /* reste visible pendant le défilement */
-  bottom: 25px;
-  left: 25px;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;       /* bouton rond */
-  background: var(--vert);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 1.3rem;
-  box-shadow: 0 3px 10px rgba(0,0,0,.2);
+/* ===== Couleurs principales ===== */
+:root {
+    --vert: #2e9e82;
+    --vert-fonce: #1f7a63;
+    --fond: #f4faf8;
 }
-.btn-haut:hover { background: var(--vert-fonce); color: #fff; }
+
+/* ===== Style général ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--fond);
+    color: #333;
+}
+
+/* ===== Barre de navigation ===== */
+.navbar-flottante {
+    background: white;
+    border-radius: 30px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    max-width: 1150px;
+}
+
+.navbar-brand {
+    color: var(--vert);
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #333;
+    font-size: 14px;
+    padding: 8px 12px !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--vert);
+    color: white;
+    border-radius: 20px;
+}
+
+/* ===== Logo ===== */
+.logo-rond {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ===== Titres ===== */
+.titre-page {
+    color: var(--vert);
+    text-align: center;
+    font-weight: bold;
+    margin: 40px 0;
+}
+
+.sous-titre {
+    color: var(--vert);
+    font-weight: bold;
+    margin: 30px 0 15px;
+}
+
+/* ===== Page d'accueil ===== */
+.salut {
+    color: var(--vert);
+    font-size: 22px;
+}
+
+.nom {
+    color: var(--vert);
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.photo-arrondie {
+    width: 100%;
+    max-width: 320px;
+    border: 5px solid var(--vert);
+    border-radius: 25px;
+}
+
+/* ===== Réseaux sociaux ===== */
+.reseaux a {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    background: var(--vert);
+    color: white;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.reseaux a:hover {
+    background: var(--vert-fonce);
+}
+
+/* ===== Parcours et stages ===== */
+.carte-parcours {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--vert);
+    border-radius: 15px;
+}
+
+.carte-parcours .infos {
+    flex: 1;
+}
+
+.carte-parcours h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.carte-parcours p {
+    font-size: 14px;
+    color: #555;
+}
+
+.badge-date {
+    background: #d9f0ea;
+    color: var(--vert-fonce);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.img-diplome {
+    width: 110px;
+    border-radius: 6px;
+}
+
+/* ===== Tableaux et compétences ===== */
+.table-competences {
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border-collapse: collapse;
+}
+
+.table-competences th {
+    background: var(--vert);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.table-competences td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.tag {
+    display: inline-block;
+    background: #d9f0ea;
+    color: var(--vert-fonce);
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin: 3px;
+}
+
+/* ===== Cartes événements et passions ===== */
+.carte-event {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.carte-event img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.carte-event .contenu {
+    padding: 18px;
+}
+
+.carte-event h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.carte-event p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===== Quiz, contact et témoignage ===== */
+.quiz-carte {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.quiz-carte h1 {
+    color: var(--vert);
+    text-align: center;
+}
+
+.question {
+    border-left: 4px solid var(--vert);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+.option {
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background: #eef8f5;
+}
+
+/* ===== Boutons ===== */
+.btn-vert,
+.btn-sombre {
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-vert {
+    background: var(--vert);
+}
+
+.btn-vert:hover {
+    background: var(--vert-fonce);
+}
+
+.btn-sombre {
+    background: #2b3a42;
+}
+
+/* ===== Résultat du quiz ===== */
+.resultat-quiz {
+    border: 2px solid var(--vert);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* ===== Pied de page ===== */
+footer {
+    background: var(--vert-fonce);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+/* ===== Bouton retour en haut ===== */
+.btn-haut {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 42px;
+    height: 42px;
+    background: var(--vert);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-haut:hover {
+    background: var(--vert-fonce);
+}

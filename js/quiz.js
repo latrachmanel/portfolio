@@ -22,10 +22,7 @@ form.onsubmit = function(e) {
 
     for (let i = 0; i < questions.length; i++) {
         let q = questions[i];
-
-        let choix = form.querySelector(
-            'input[name="' + q.id + '"]:checked'
-        );
+        let choix = form.querySelector('input[name="' + q.id + '"]:checked');
 
         if (choix != null && choix.value == q.bonne) {
             note = note + 2;

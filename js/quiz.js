@@ -1,13 +1,12 @@
-
 const questions = [
     { id: "q1", bonne: 1, texte: "Langage pour structurer une page web", reponse: "HTML" },
     { id: "q2", bonne: 2, texte: "Symbole d'une classe CSS", reponse: ". (point)" },
-    { id: "q3", bonne: 2, texte: "Balise du menu de navigation", reponse: "<nav>" },
-    { id: "q4", bonne: 0, texte: "Balise du contenu principal", reponse: "<main>" },
+    { id: "q3", bonne: 2, texte: "Balise du menu de navigation", reponse: "&lt;nav&gt;" },
+    { id: "q4", bonne: 0, texte: "Balise du contenu principal", reponse: "&lt;main&gt;" },
     { id: "q5", bonne: 0, texte: "Couleur du texte en CSS", reponse: "color" },
     { id: "q6", bonne: 1, texte: "Variable modifiable en JavaScript", reponse: "let" },
     { id: "q7", bonne: 0, texte: "Sélectionner un élément par id", reponse: "getElementById()" },
-    { id: "q8", bonne: 1, texte: "Balise pour une image", reponse: "<img>" },
+    { id: "q8", bonne: 1, texte: "Balise pour une image", reponse: "&lt;img&gt;" },
     { id: "q9", bonne: 1, texte: "Attribut du lien CSS", reponse: "href" },
     { id: "q10", bonne: 2, texte: "Conteneur Bootstrap", reponse: ".container" }
 ];
